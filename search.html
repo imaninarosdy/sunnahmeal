@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sunnah Meal Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo">Sunnah Meal</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="search.html">Search</a></li>
+      <li><a href="planner.html">Weekly Planner</a></li>
+    </ul>
+  </nav>
+
+<div class="meal-container">
+  <div class="meal-card">
+    <h2> Ingredients recommendation</h2>
+      <ul>
+        <li>dates</li>
+        <li>milk</li>
+        <li>honey</li>
+        <li>figs</li>
+        <li>barley</li>
+        <li>coconut</li>
+      </ul>
+  </div>
+</div>
+  <p>What's inside your fridge?</p>
+
+  <input type="text" id="ingredient" placeholder="Enter ingredient (e.g. honey)">
+  <button onclick="searchRecipes()">Search</button>
+
+  <div id="recipes"></div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
